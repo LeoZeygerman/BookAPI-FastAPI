@@ -10,6 +10,7 @@ from app.routers.books import router as book_router
 from app.database import engine
 
 
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     async with engine.begin() as conn:
